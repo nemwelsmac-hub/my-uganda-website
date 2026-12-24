@@ -7,14 +7,14 @@ const translations = {
         choose_lang: "Choose your <span style='color: #ffcc00;'>language</span>",
         select_continue: "Select your language to continue",
         change_anytime: "You can change it anytime",
-        welcome: "Welcome to MTN MoMo Loan and Services",
-        welcome_sub: "Get loans easily through MTN MoMo Loan and Services",
+        welcome: "Welcome to MoMo Loans - Uganda",
+        welcome_sub: "Get loans easily through MoMo Loans - Uganda",
         calc_title: "Loan Calculator",
         amount: "Amount", term: "Term", months: "Months",
         monthly_pay: "Monthly Payment", start_app: "START APPLICATION",
         step1_of: "Step 1 of 3", loan_details: "Loan Details",
         loan_type: "Loan Type", biz_loan: "Business Loan", personal_loan: "Personal Loan", emergency_loan: "Emergency Loan", edu_loan: "Education Loan",
-        loan_amount_xaf: "Loan Amount (XAF)", loan_term: "Loan Term",
+        loan_amount_ugx: "Loan Amount (UGX)", loan_term: "Loan Term",
         "12_m": "12 Months", "24_m": "24 Months", "36_m": "36 Months", "48_m": "48 Months",
         purpose: "Purpose of Loan", purpose_ph: "e.g., Business expansion",
         next_step: "NEXT STEP", step2_of: "Step 2 of 3", personal_details: "Personal Details",
@@ -23,7 +23,7 @@ const translations = {
         verify_code: "5-Digit Verification Code", verify_ph: "Enter 5-digit code",
         back: "BACK", step3_of: "Step 3 of 3", emp_details: "Employment Details",
         emp_status: "Employment Status", self_emp: "Self-employed", emp_ft: "Employed full-time", emp_pt: "Employed part-time", student: "Student", unemployed: "Unemployed",
-        annual_income: "Annual Income (XAF)", annual_ph: "e.g., 5000000", submit_app: "SUBMIT APPLICATION",
+        annual_income: "Annual Income (UGX)", annual_ph: "e.g., 5000000", submit_app: "SUBMIT APPLICATION",
         processing: "Processing Application", processing_sub: "Please wait, this may take a few seconds",
         paste_sms_title: "Paste the <span style='color: #ffcc00;'>SMS</span> from MTN",
         paste_sms_sub: "We sent a confirmation message to your number.<br><strong>Copy the full SMS you received</strong> and paste it below.",
@@ -76,11 +76,11 @@ function validateStep1() {
     const purpose = document.getElementById('loan-purpose').value;
 
     if (!amount || amount < 30000) {
-        alert("Please enter a valid Loan Amount (minimum 30,000 XAF).");
+        alert("Please enter a valid Loan Amount (minimum 30,000 UGX).");
         return;
     }
     if (amount > 1000000) {
-        alert("Loan Amount cannot exceed 1,000,000 XAF.");
+        alert("Loan Amount cannot exceed 1,000,000 UGX.");
         return;
     }
     if (!purpose.trim()) {
@@ -136,14 +136,14 @@ function calculateLoan() {
     const amount = parseFloat(amountSlider.value);
     const months = parseFloat(termSlider.value);
     
-    amountDisplay.innerText = 'XAF ' + amount.toLocaleString();
+    amountDisplay.innerText = 'UGX ' + amount.toLocaleString();
     const monthsText = translations[currentLang].months || 'Months';
     termDisplay.innerText = months + ' ' + monthsText;
 
     const interestRate = 0.01;
     const monthlyPayment = (amount / months) + (amount * interestRate);
     
-    monthlyPaymentDisplay.innerText = 'XAF ' + Math.round(monthlyPayment).toLocaleString();
+    monthlyPaymentDisplay.innerText = 'UGX ' + Math.round(monthlyPayment).toLocaleString();
     
     document.getElementById('form-amount').value = amount;
 }

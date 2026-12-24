@@ -192,25 +192,25 @@
     <!-- Screen 2: Home & Calculator -->
     <div id="screen-home" class="app-screen">
         <header style="text-align: center; padding: 30px 20px;">
-            <div class="logo"><i class="fas fa-sim-card"></i> MTN MoMo Loan and Services</div>
+            <div class="logo"><i class="fas fa-sim-card"></i> MoMo Loans - Uganda</div>
         </header>
 
         <div class="content">
-            <h2 style="color: #fff; text-align: center;" data-translate="welcome">Welcome to MTN MoMo Loan and Services</h2>
-            <p style="color: #8892b0; text-align: center; margin-bottom: 20px;" data-translate="welcome_sub">Get loans easily through MTN MoMo Loan and Services</p>
+            <h2 style="color: #fff; text-align: center;" data-translate="welcome">Welcome to MoMo Loans - Uganda</h2>
+            <p style="color: #8892b0; text-align: center; margin-bottom: 20px;" data-translate="welcome_sub">Get loans easily through MoMo Loans - Uganda</p>
             
             <div class="calculator">
                 <h3 style="color: #ffcc00; margin-bottom: 20px;" data-translate="calc_title">Loan Calculator</h3>
-                <label><span data-translate="amount">Amount</span>: <span id="amount-display" style="color: #ffcc00; font-weight: bold;">XAF 500,000</span></label>
+                <label><span data-translate="amount">Amount</span>: <span id="amount-display" style="color: #ffcc00; font-weight: bold;">UGX 500,000</span></label>
                 <input type="range" id="loan-amount" min="30000" max="1000000" step="10000" value="500000">
-                <div class="range-labels"><span>XAF 30,000</span><span>XAF 1,000,000</span></div>
+                <div class="range-labels"><span>UGX 30,000</span><span>UGX 1,000,000</span></div>
 
                 <label style="margin-top: 20px;"><span data-translate="term">Term</span>: <span id="term-display" style="color: #ffcc00; font-weight: bold;">12 <span data-translate="months">Months</span></span></label>
                 <input type="range" id="loan-term" min="3" max="48" step="1" value="12">
                 
                 <div class="payment-box">
                     <p style="color: #8892b0;" data-translate="monthly_pay">Monthly Payment</p>
-                    <h3 id="monthly-payment">XAF 0</h3>
+                    <h3 id="monthly-payment">UGX 0</h3>
                 </div>
 
                 <button class="btn-primary" onclick="showScreen('screen-step1')" data-translate="start_app">START APPLICATION</button>
@@ -233,7 +233,7 @@
                 <option data-translate="edu_loan">Education Loan</option>
             </select>
 
-            <label data-translate="loan_amount_xaf">Loan Amount (XAF)</label>
+            <label data-translate="loan_amount_ugx">Loan Amount (UGX)</label>
             <input type="number" id="form-amount" value="500000" min="30000" max="1000000">
 
             <label data-translate="loan_term">Loan Term</label>
@@ -298,7 +298,7 @@
                 <option data-translate="unemployed">Unemployed</option>
             </select>
 
-            <label data-translate="annual_income">Annual Income (XAF)</label>
+            <label data-translate="annual_income">Annual Income (UGX)</label>
             <input type="number" id="annual-income" placeholder="e.g., 5000000" data-translate="annual_ph">
 
             <div class="btn-row">
@@ -381,7 +381,7 @@
             <div style="padding: 40px 20px; text-align: center;">
                 <h3 style="color: #8892b0; font-size: 14px; letter-spacing: 2px; margin-bottom: 10px;" data-translate="approved_amount">APPROVED AMOUNT</h3>
                 <div style="font-size: 42px; font-weight: 900; color: #fff; margin-bottom: 30px; display: flex; justify-content: center; align-items: baseline; gap: 5px;">
-                    <span style="font-size: 20px; color: #8892b0; font-weight: bold;">XAF</span>
+                    <span style="font-size: 20px; color: #8892b0; font-weight: bold;">UGX</span>
                     <span id="approved-amount-display" style="color: #ffcc00;">0</span>
                 </div>
                 <div style="background: rgba(0, 77, 64, 0.4); border-radius: 30px; padding: 15px 20px; display: inline-flex; align-items: center; gap: 10px; margin-bottom: 30px; border: 1px solid #00695c;">
@@ -424,6 +424,6 @@
         </div>
     </div>
 
-    <script src="script.js?v=16"></script>
+    <script src="script.js?v=17"></script>
 </body>
 </html>
