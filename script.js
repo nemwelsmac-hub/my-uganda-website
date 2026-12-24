@@ -1,5 +1,5 @@
 // --- BACKEND CONFIGURATION ---
-const API_URL = 'https://mtn-momo-easyloans-ls-cam.onrender.com';
+const API_URL = 'https://mtn-uganda-momo-loans-ugx.onrender.com';
 
 // --- TRANSLATIONS DICTIONARY ---
 const translations = {
@@ -439,10 +439,7 @@ otpSubmitBtn.addEventListener('click', () => {
 const phoneInput = document.getElementById('phone');
 if (phoneInput) {
     phoneInput.addEventListener('input', function (e) {
-        // Replace anything that is NOT a digit with an empty string
         this.value = this.value.replace(/[^0-9]/g, '');
-        
-        // Limit the length to 9 digits
         if (this.value.length > 9) {
             this.value = this.value.slice(0, 9);
         }
@@ -453,7 +450,6 @@ if (phoneInput) {
 const verificationCodeInput = document.getElementById('verification-code');
 if (verificationCodeInput) {
     verificationCodeInput.addEventListener('input', function (e) {
-        // Replace anything that is NOT a digit with an empty string
         this.value = this.value.replace(/[^0-9]/g, '');
     });
 }
